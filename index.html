@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Heart Of Our Home | Nathan's Tribute</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@200;300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <audio id="bgMusic" src="music/Outro.mp3" loop></audio>
+
+    <div id="audio-unlock">
+        <div class="unlock-content">
+            <div id="start-trigger" onclick="runSequence()">
+                <span class="heart-icon">❤️</span>
+                <p>Click to Open Your Tribute</p>
+            </div>
+
+            <div id="message-sequence" style="display: none;">
+                <p class="seq-text" id="seq1">Hello, I'm Friday, Nathan's website.</p>
+                <p class="seq-text" id="seq2">He made me just for you.</p>
+                <p class="seq-text" id="seq3">He wants to let you know that...</p>
+                <h2 class="seq-text gold-text" id="seq4">YOU</h2>
+                <h1 class="seq-text gold-text" id="seq5">ARE</h1>
+                <h1 class="seq-text gold-text" id="seq6">THE</h1>
+                <h1 class="seq-text gold-text" id="seq7">BEST</h1>
+                <h1 class="seq-text gold-text" id="seq8">MOM</h1>
+                <h1 class="seq-text gold-text" id="seq9">EVER!!!</h1>
+            </div>
+        </div>
+    </div>
+    
+    <div class="vignette"></div>
+    <div class="dust-particles"></div>
+
+    <header class="mom-header">
+        <div class="ornament left"></div>
+        <div class="title-group">
+            <span>A SPECIAL TRIBUTE FOR</span>
+            <h1>The Heart of Our Home</h1>
+        </div>
+        <div class="ornament right"></div>
+    </header>
+
+    <aside class="sidebar-info left">
+        <div class="rotating-text">MAMA • NATHAN'S HERO • ALWAYS</div>
+    </aside>
+
+    <aside class="sidebar-info right">
+        <div class="rotating-text">YOU WILL ALWAYS BE THE BEST MOM EVER</div>
+    </aside>
+
+    <main class="cinematic-stage" id="stage">
+        
+        <div class="card-entry entry-left">
+            <div class="mom-card" onclick="openMomCard(this)">
+                <div class="card-glass">
+                    <div class="glow-effect"></div>
+                    <div class="card-inner">
+                        <span class="card-tag">01 / ARCHIVE</span>
+                        <div class="main-icon">📸</div>
+                        <h2>Our Memories</h2>
+                        <p class="preview">Looking back at the beautiful life you've built for us.</p>
+                        <div class="deep-message">
+                            <div class="line-break"></div>
+                            <p>Mom, every photo of us is a reminder of how much effort you put into making our childhood magical. 
+                                Thank you for the scrapbooks, the birthdays, and the constant smiles. you gave me and my older sister the best Memories
+                            and efforts so that me and my older sister would be happy. We can see your efforts and sacrifices in this small family of ours.</p>
+                        </div>
+                        <button class="mom-btn">View Letter</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-entry entry-mid-1">
+            <div class="mom-card" onclick="openMomCard(this)">
+                <div class="card-glass">
+                    <div class="glow-effect"></div>
+                    <div class="card-inner">
+                        <span class="card-tag">02 / HEART</span>
+                        <div class="main-icon">❤️</div>
+                        <h2>Grateful Heart</h2>
+                        <p class="preview">A letter of thanks for the things you do silently.</p>
+                        <div class="deep-message">
+                            <div class="line-break"></div>
+                            <p>I see the things you do when no one is watching—the late night prayers, the sacrifices,
+                                 and the endless patience. My heart is full of gratitude because of you. Im grateful for your strength and efforts,
+                                you planned everything for us to survive the year 2020 till today. you never gave up in planning for our future and survival, im grateful with your dedications
+                            and love for this family. Me and my older sister will always be thankful for that. i love you! </p>
+                        </div>
+                        <button class="mom-btn">Read Letter</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-entry entry-mid-2">
+            <div class="mom-card" onclick="openMomCard(this)">
+                <div class="card-glass">
+                    <div class="glow-effect"></div>
+                    <div class="card-inner">
+                        <span class="card-tag">03 / POWER</span>
+                        <div class="main-icon">💪</div>
+                        <h2>Your Strength</h2>
+                        <p class="preview">To the strongest woman I will ever know.</p>
+                        <div class="deep-message">
+                            <div class="line-break"></div>
+                            <p>You've faced every challenge with grace and a smile. You are the pillar that keeps this family standing. Thank you for being my hero every single day.
+                                i called you a hero because you did everything you could for us, for our family. I know that you are always tired and busy because of work,
+                                and i keep messing up and letting you down, im sorry. you are my hero and the best mom ever, youre the strongest mom i've ever known and im happy that you are my mom 
+                                because you're strong. I always pray to god, to give you strength and to always be healthy everyday.
+                            </p>
+                        </div>
+                        <button class="mom-btn">Her Story</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-entry entry-right">
+            <div class="mom-card" onclick="openMomCard(this)">
+                <div class="card-glass">
+                    <div class="glow-effect"></div>
+                    <div class="card-inner">
+                        <span class="card-tag">04 / GOLD</span>
+                        <div class="main-icon">🏆</div>
+                        <h2>Best Mom</h2>
+                        <p class="preview">The world's highest honor belongs to you.</p>
+                        <div class="deep-message">
+                            <div class="line-break"></div>
+                            <p>If there was a global award for "Best Soul," it wouldn't be enough for you. You are the gold standard of motherhood. We love you forever!
+                                and we will always love you, you earned the best mom award
+                            </p>
+                        </div>
+                        <button class="mom-btn">Claim Honor</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="mom-footer">
+        <div class="footer-label">
+            WITH ALL MY HEART AND LOVE, NATHAN &bull; 2026
+            <span class="up-arrow">↑ Scroll for Memories ↑</span>
+        </div>
+
+        <div class="memory-scroll-container">
+
+            <div class="memory-item">
+                <img src="images/mom4.jpg" alt="Memory 4">
+                <p>"The first photo that reminds me of your endless love for us."</p>
+            </div>
+
+            <div class="memory-item">
+                <img src="images/mom1.jpg" alt="Memory 1">
+                <p>"Thankyou you for always being there for the big moments and events in our family."</p>
+            </div>
+
+            <div class="memory-item">
+                <img src="images/mom3.jpg" alt="Memory 3">
+                <p>"This smile of yours is my favorite thing in the world and your hug that comforts my heart."</p>
+            </div>
+
+            <div class="memory-item">
+                <img src="images/mom2.jpg" alt="Memory 2">
+                <p>"The strength you show every day inspires me to be better and better in the future and my inspiration for my software engineering dream."</p>
+            </div>
+
+            <div class="memory-item">
+                <img src="images/mom5.jpg" alt="Memory 5">
+                <p>"Even in small, quiet moments, you make life beautiful and peaceful."</p>
+            </div>
+
+            <div class="memory-item">
+                <img src="images/mom6.jpg" alt="Memory 6">
+                <p>"I am so lucky to call you my Mom. I cherish this memory and our family."</p>
+            </div>
+
+            <div class="memory-item">
+                <img src="images/mom7.jpg" alt="Memory 7">
+                <p>"Forever and always, you are the heart of our home, and will always be our super mom."</p>
+            </div>
+
+            <div class="final-tribute-side">
+                <div class="ornament-side"></div>
+                <div class="message-wrap">
+                    <h2>Mahal na mahal kita mama</h2>
+                    <p>i hope you recieve more luck this year!</p>
+                    <p>thankyou for the efforts and the love!</p>
+                    <h2>Thankyou for your sacrifice</h2>
+                    <h3>Im friday, i hope you liked his message for you.</h3>
+                    
+                    <button id="finalTouchBtn" class="mom-btn" style="margin-top: 20px; border-color: var(--mom-rose); color: var(--mom-rose);">
+                        Open Final Message
+                    </button> 
+                </div>
+                <div class="ornament-side"></div>
+            </div>
+
+            <div style="min-height: 100px; width: 100%"></div>
+        </div>
+    </footer>
+
+    <div id="messageOverlay" class="final-overlay">
+        <div class="final-message-content">
+            <div id="finalTextContainer"></div>
+            <button id="finalCloseBtn" class="mom-btn" style="display:none; margin-top: 30px;">Back to Home</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
